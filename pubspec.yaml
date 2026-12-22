@@ -2,7 +2,7 @@ name: wrangle
 description: >-
   Google's ANGLE (OpenGL ES 3 and EGL on Metal), built from a pinned commit and bundled into Flutter and Dart apps
   as a native library by a build hook.
-version: 0.1.0-dev.1
+version: 1.0.0
 repository: https://github.com/kamora/angle
 issue_tracker: https://github.com/kamora/angle/issues
 platforms:
